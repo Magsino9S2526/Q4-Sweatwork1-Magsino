@@ -1,0 +1,19 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#result {
+    font-size: 1.1rem;
+}
+
+.success {
+    color: green;
+}
+
+.error {
+    color: red;
+}
+
+.warning {
+    color: orange;
+}
